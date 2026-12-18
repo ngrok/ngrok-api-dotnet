@@ -50,7 +50,7 @@ namespace NgrokApi
         [JsonProperty("ip_restriction")]
         public EndpointIpPolicy IpRestriction { get; set; }
         // <summary>
-        // the traffic policy associated with this edge or null
+        // the Traffic Policy associated with this edge or null
         // </summary>
         [JsonProperty("traffic_policy")]
         public EndpointTrafficPolicy TrafficPolicy { get; set; }

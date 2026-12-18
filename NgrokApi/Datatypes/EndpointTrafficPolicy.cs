@@ -17,7 +17,7 @@ namespace NgrokApi
         [JsonProperty("enabled")]
         public bool? Enabled { get; set; }
         // <summary>
-        // the traffic policy that should be applied to the traffic on your endpoint.
+        // the Traffic Policy that should be applied to the traffic on your endpoint.
         // </summary>
         [JsonProperty("value")]
         public string Value { get; set; }

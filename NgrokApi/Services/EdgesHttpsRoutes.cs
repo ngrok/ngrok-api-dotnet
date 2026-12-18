@@ -21,7 +21,7 @@ namespace NgrokApi
         // Create an HTTPS Edge Route
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-routes-create
+        // https://ngrok.com/docs/api-reference/edgeshttpsroutes/create
         public async Task<HttpsEdgeRoute> Create(HttpsEdgeRouteCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -39,7 +39,7 @@ namespace NgrokApi
         // Get an HTTPS Edge Route by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-routes-get
+        // https://ngrok.com/docs/api-reference/edgeshttpsroutes/get
         public async Task<HttpsEdgeRoute> Get(EdgeRouteItem arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -62,7 +62,7 @@ namespace NgrokApi
         // existing module via this API, instead use the delete module API.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-routes-update
+        // https://ngrok.com/docs/api-reference/edgeshttpsroutes/update
         public async Task<HttpsEdgeRoute> Update(HttpsEdgeRouteUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -80,7 +80,7 @@ namespace NgrokApi
         // Delete an HTTPS Edge Route by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-routes-delete
+        // https://ngrok.com/docs/api-reference/edgeshttpsroutes/delete
         public async Task Delete(EdgeRouteItem arg)
         {
             List<KeyValuePair<string, string>> query = null;

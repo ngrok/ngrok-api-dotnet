@@ -21,7 +21,7 @@ namespace NgrokApi
         // Create a new bot user
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-bot-users-create
+        // https://ngrok.com/docs/api-reference/botusers/create
         public async Task<BotUser> Create(BotUserCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -39,7 +39,7 @@ namespace NgrokApi
         // Delete a bot user by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-bot-users-delete
+        // https://ngrok.com/docs/api-reference/botusers/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -60,7 +60,7 @@ namespace NgrokApi
         // Get the details of a Bot User by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-bot-users-get
+        // https://ngrok.com/docs/api-reference/botusers/get
         public async Task<BotUser> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -99,7 +99,7 @@ namespace NgrokApi
         // List all bot users in this account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-bot-users-list
+        // https://ngrok.com/docs/api-reference/botusers/list
         public IAsyncEnumerable<BotUser> List(string limit = null, string beforeId = null)
         {
             return new Iterator<BotUser>(beforeId, async lastId =>
@@ -117,7 +117,7 @@ namespace NgrokApi
         // Update attributes of a bot user by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-bot-users-update
+        // https://ngrok.com/docs/api-reference/botusers/update
         public async Task<BotUser> Update(BotUserUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

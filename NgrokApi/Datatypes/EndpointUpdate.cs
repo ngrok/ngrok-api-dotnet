@@ -21,7 +21,7 @@ namespace NgrokApi
         [JsonProperty("url")]
         public string Url { get; set; }
         // <summary>
-        // The traffic policy attached to this endpoint
+        // The Traffic Policy attached to this endpoint
         // </summary>
         [JsonProperty("traffic_policy")]
         public string TrafficPolicy { get; set; }

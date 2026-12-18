@@ -11,12 +11,12 @@ namespace NgrokApi
     public class BotUserCreate
     {
         // <summary>
-        // human-readable name used to identify the bot
+        // human-readable name used to identify the service user
         // </summary>
         [JsonProperty("name")]
         public string Name { get; set; }
         // <summary>
-        // whether or not the bot is active
+        // whether or not the service user is active
         // </summary>
         [JsonProperty("active")]
         public bool? Active { get; set; }

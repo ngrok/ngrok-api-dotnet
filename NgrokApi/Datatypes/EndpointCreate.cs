@@ -16,13 +16,13 @@ namespace NgrokApi
         [JsonProperty("url")]
         public string Url { get; set; }
         // <summary>
-        // Type of endpoint. Only 'cloud' is currently supported (represents a cloud
-        // endpoint). Defaults to 'cloud' if not specified.
+        // Type of endpoint. Only 'cloud' is currently supported (represents a Cloud
+        // Endpoint). Defaults to 'cloud' if not specified.
         // </summary>
         [JsonProperty("type")]
         public string Type { get; set; }
         // <summary>
-        // The traffic policy attached to this endpoint
+        // The Traffic Policy attached to this endpoint
         // </summary>
         [JsonProperty("traffic_policy")]
         public string TrafficPolicy { get; set; }

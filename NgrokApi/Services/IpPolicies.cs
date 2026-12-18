@@ -30,7 +30,7 @@ namespace NgrokApi
         // a traffic source via an endpoint configuration or IP restriction.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policies-create
+        // https://ngrok.com/docs/api-reference/ippolicies/create
         public async Task<IpPolicy> Create(IpPolicyCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -50,7 +50,7 @@ namespace NgrokApi
         // but has zero rules.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policies-delete
+        // https://ngrok.com/docs/api-reference/ippolicies/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -71,7 +71,7 @@ namespace NgrokApi
         // Get detailed information about an IP policy by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policies-get
+        // https://ngrok.com/docs/api-reference/ippolicies/get
         public async Task<IpPolicy> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -111,7 +111,7 @@ namespace NgrokApi
         // List all IP policies on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policies-list
+        // https://ngrok.com/docs/api-reference/ippolicies/list
         public IAsyncEnumerable<IpPolicy> List(string limit = null, string beforeId = null)
         {
             return new Iterator<IpPolicy>(beforeId, async lastId =>
@@ -129,7 +129,7 @@ namespace NgrokApi
         // Update attributes of an IP policy by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policies-update
+        // https://ngrok.com/docs/api-reference/ippolicies/update
         public async Task<IpPolicy> Update(IpPolicyUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

@@ -13,7 +13,7 @@ namespace NgrokApi
     // href="https://ngrok.com/docs/api#authentication">ngrok
     //  API</see>. You may use the API itself
     //  to provision and manage API Keys but you'll need to provision your first API
-    //  key from the <see href="https://dashboard.ngrok.com/api/keys">API Keys
+    //  key from the <see href="https://dashboard.ngrok.com/api-keys">API Keys
     // page</see> on your
     //  ngrok.com dashboard.
     // </summary>
@@ -32,7 +32,7 @@ namespace NgrokApi
         // ngrok API.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-api-keys-create
+        // https://ngrok.com/docs/api-reference/apikeys/create
         public async Task<ApiKey> Create(ApiKeyCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -50,7 +50,7 @@ namespace NgrokApi
         // Delete an API key by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-api-keys-delete
+        // https://ngrok.com/docs/api-reference/apikeys/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -71,7 +71,7 @@ namespace NgrokApi
         // Get the details of an API key by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-api-keys-get
+        // https://ngrok.com/docs/api-reference/apikeys/get
         public async Task<ApiKey> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -111,7 +111,7 @@ namespace NgrokApi
         // List all API keys owned by this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-api-keys-list
+        // https://ngrok.com/docs/api-reference/apikeys/list
         public IAsyncEnumerable<ApiKey> List(string limit = null, string beforeId = null)
         {
             return new Iterator<ApiKey>(beforeId, async lastId =>
@@ -129,7 +129,7 @@ namespace NgrokApi
         // Update attributes of an API key by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-api-keys-update
+        // https://ngrok.com/docs/api-reference/apikeys/update
         public async Task<ApiKey> Update(ApiKeyUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

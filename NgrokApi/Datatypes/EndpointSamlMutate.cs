@@ -48,15 +48,15 @@ namespace NgrokApi
         [JsonProperty("idp_metadata")]
         public string IdpMetadata { get; set; }
         // <summary>
-        // If true, indicates that whenever we redirect a user to the IdP for
+        // If true, indicates that whenever ngrok redirects a user to the IdP for
         // authentication that the IdP must prompt the user for authentication credentials
         // even if the user already has a valid session with the IdP.
         // </summary>
         [JsonProperty("force_authn")]
         public bool ForceAuthn { get; set; }
         // <summary>
-        // If true, the IdP may initiate a login directly (e.g. the user does not need to
-        // visit the endpoint first and then be redirected). The IdP should set the
+        // If true, the IdP may initiate a login directly (for example, the user does not
+        // need to visit the endpoint first and then be redirected). The IdP should set the
         // <c>RelayState</c> parameter to the target URL of the resource they want the user
         // to be redirected to after the SAML login assertion has been processed.
         // </summary>

@@ -22,10 +22,16 @@ namespace NgrokApi
         // </summary>
         [JsonProperty("active")]
         public bool? Active { get; set; }
+        // <summary>
+        // roles that replace the service user's current roles. Any choice other than
+        // developer needs a plan with role-based access control.
+        // </summary>
+        [JsonProperty("roles")]
+        public List<string> Roles { get; set; }
 
         public override string ToString()
         {
-            return $"ServiceUserUpdate Id={ Id }  Name={ Name }  Active={ Active } ";
+            return $"ServiceUserUpdate Id={ Id }  Name={ Name }  Active={ Active }  Roles={ Roles } ";
         }
 
         public override int GetHashCode()
@@ -38,6 +44,8 @@ namespace NgrokApi
                 hash = hash * 23 + (Name?.GetHashCode() ?? 0);
 
                 hash = hash * 23 + Convert.ToInt32(Active);
+                hash = hash * 23 + (Roles?.GetHashCode() ?? 0);
+
                 return hash;
             }
         }
@@ -54,6 +62,7 @@ namespace NgrokApi
                  this.Id == other.Id
                 && this.Name == other.Name
                 && this.Active == other.Active
+                && this.Roles == other.Roles
             );
         }
 

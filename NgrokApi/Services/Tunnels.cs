@@ -43,7 +43,7 @@ namespace NgrokApi
         // List all online tunnels currently running on the account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnels-list
+        // https://ngrok.com/docs/api-reference/tunnels/list
         public IAsyncEnumerable<Tunnel> List(string limit = null, string beforeId = null)
         {
             return new Iterator<Tunnel>(beforeId, async lastId =>
@@ -61,7 +61,7 @@ namespace NgrokApi
         // Get the status of a tunnel by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnels-get
+        // https://ngrok.com/docs/api-reference/tunnels/get
         public async Task<Tunnel> Get(string id)
         {
             var arg = new Item() { Id = id };

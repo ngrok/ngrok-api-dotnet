@@ -44,14 +44,14 @@ namespace NgrokApi
         // <summary>
         // deprecated: With the launch of the ngrok Global Network domains traffic is now
         // handled globally. This field applied only to endpoints. Note that agents may
-        // still connect to specific regions. Optional, null by default. (au, eu, ap, us,
-        // jp, in, sa)
+        // still connect to specific regions. Optional, null by default. (<c>au</c>,
+        // <c>eu</c>, <c>ap</c>, <c>us</c>, <c>jp</c>, <c>in</c>, <c>sa</c>)
         // </summary>
         [JsonProperty("region")]
         public string Region { get; set; }
         // <summary>
         // DNS CNAME target for a custom hostname, or null if the reserved domain is a
-        // subdomain of an ngrok owned domain (e.g. *.ngrok.app)
+        // subdomain of an ngrok owned domain (for example, *.ngrok.app)
         // </summary>
         [JsonProperty("cname_target")]
         public string CnameTarget { get; set; }
@@ -83,8 +83,7 @@ namespace NgrokApi
         [JsonProperty("acme_challenge_cname_target")]
         public string AcmeChallengeCnameTarget { get; set; }
         // <summary>
-        // DNS resolver targets configured for the reserved domain, or empty for "global"
-        // resolution.
+        // Region and IP resolution targets configured for the Domain.
         // </summary>
         [JsonProperty("resolves_to")]
         public List<ReservedDomainResolvesToEntry> ResolvesTo { get; set; }

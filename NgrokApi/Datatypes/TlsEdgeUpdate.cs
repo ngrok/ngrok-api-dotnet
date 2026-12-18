@@ -44,7 +44,7 @@ namespace NgrokApi
         [JsonProperty("tls_termination")]
         public EndpointTlsTermination TlsTermination { get; set; }
         // <summary>
-        // the traffic policy associated with this edge or null
+        // the Traffic Policy associated with this edge or null
         // </summary>
         [JsonProperty("traffic_policy")]
         public EndpointTrafficPolicy TrafficPolicy { get; set; }

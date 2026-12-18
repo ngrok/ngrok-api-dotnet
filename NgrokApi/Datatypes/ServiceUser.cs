@@ -35,10 +35,17 @@ namespace NgrokApi
         // </summary>
         [JsonProperty("created_at")]
         public string CreatedAt { get; set; }
+        // <summary>
+        // roles the service user holds, in a fixed order. Accepts developer,
+        // developer-readonly, and team-manager. Roles limit the service user's access
+        // tokens. They do not limit its API keys.
+        // </summary>
+        [JsonProperty("roles")]
+        public List<string> Roles { get; set; }
 
         public override string ToString()
         {
-            return $"ServiceUser Id={ Id }  Uri={ Uri }  Name={ Name }  Active={ Active }  CreatedAt={ CreatedAt } ";
+            return $"ServiceUser Id={ Id }  Uri={ Uri }  Name={ Name }  Active={ Active }  CreatedAt={ CreatedAt }  Roles={ Roles } ";
         }
 
         public override int GetHashCode()
@@ -54,6 +61,8 @@ namespace NgrokApi
 
                 hash = hash * 23 + Convert.ToInt32(Active);
                 hash = hash * 23 + (CreatedAt?.GetHashCode() ?? 0);
+
+                hash = hash * 23 + (Roles?.GetHashCode() ?? 0);
 
                 return hash;
             }
@@ -73,6 +82,7 @@ namespace NgrokApi
                 && this.Name == other.Name
                 && this.Active == other.Active
                 && this.CreatedAt == other.CreatedAt
+                && this.Roles == other.Roles
             );
         }
 

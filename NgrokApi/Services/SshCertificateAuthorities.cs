@@ -26,7 +26,7 @@ namespace NgrokApi
         // Create a new SSH Certificate Authority
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-certificate-authorities-create
+        // https://ngrok.com/docs/api-reference/sshcertificateauthorities/create
         public async Task<SshCertificateAuthority> Create(SshCertificateAuthorityCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -44,7 +44,7 @@ namespace NgrokApi
         // Delete an SSH Certificate Authority
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-certificate-authorities-delete
+        // https://ngrok.com/docs/api-reference/sshcertificateauthorities/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -65,7 +65,7 @@ namespace NgrokApi
         // Get detailed information about an SSH Certificate Authority
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-certificate-authorities-get
+        // https://ngrok.com/docs/api-reference/sshcertificateauthorities/get
         public async Task<SshCertificateAuthority> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -105,7 +105,7 @@ namespace NgrokApi
         // List all SSH Certificate Authorities on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-certificate-authorities-list
+        // https://ngrok.com/docs/api-reference/sshcertificateauthorities/list
         public IAsyncEnumerable<SshCertificateAuthority> List(string limit = null, string beforeId = null)
         {
             return new Iterator<SshCertificateAuthority>(beforeId, async lastId =>
@@ -123,7 +123,7 @@ namespace NgrokApi
         // Update an SSH Certificate Authority
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-certificate-authorities-update
+        // https://ngrok.com/docs/api-reference/sshcertificateauthorities/update
         public async Task<SshCertificateAuthority> Update(SshCertificateAuthorityUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

@@ -24,10 +24,10 @@ namespace NgrokApi
         }
 
         // <summary>
-        // Create an endpoint, currently available only for cloud endpoints
+        // Create an endpoint, currently available only for Cloud Endpoints
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-endpoints-create
+        // https://ngrok.com/docs/api-reference/endpoints/create
         public async Task<Endpoint> Create(EndpointCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -49,20 +49,6 @@ namespace NgrokApi
             var queryParams = new List<KeyValuePair<string, string>>();
             if (arg.BeforeId != null) queryParams.Add(new KeyValuePair<string, string>("before_id", arg.BeforeId));
             if (arg.Limit != null) queryParams.Add(new KeyValuePair<string, string>("limit", arg.Limit));
-            if (arg.Id != null)
-            {
-                foreach (var item in arg.Id)
-                {
-                    queryParams.Add(new KeyValuePair<string, string>("id", item));
-                }
-            }
-            if (arg.Url != null)
-            {
-                foreach (var item in arg.Url)
-                {
-                    queryParams.Add(new KeyValuePair<string, string>("url", item));
-                }
-            }
             if (arg.Filter != null) queryParams.Add(new KeyValuePair<string, string>("filter", arg.Filter));
             query = queryParams;
             return await apiClient.Do<EndpointList>(
@@ -77,7 +63,7 @@ namespace NgrokApi
         // List all active endpoints on the account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-endpoints-list
+        // https://ngrok.com/docs/api-reference/endpoints/list
         public IAsyncEnumerable<Endpoint> List(string limit = null, string beforeId = null)
         {
             return new Iterator<Endpoint>(beforeId, async lastId =>
@@ -95,7 +81,7 @@ namespace NgrokApi
         // Get the status of an endpoint by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-endpoints-get
+        // https://ngrok.com/docs/api-reference/endpoints/get
         public async Task<Endpoint> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -114,10 +100,10 @@ namespace NgrokApi
         }
 
         // <summary>
-        // Update an Endpoint by ID, currently available only for cloud endpoints
+        // Update an Endpoint by ID, currently available only for Cloud Endpoints
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-endpoints-update
+        // https://ngrok.com/docs/api-reference/endpoints/update
         public async Task<Endpoint> Update(EndpointUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -132,10 +118,10 @@ namespace NgrokApi
         }
 
         // <summary>
-        // Delete an Endpoint by ID, currently available only for cloud endpoints
+        // Delete an Endpoint by ID, currently available only for Cloud Endpoints
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-endpoints-delete
+        // https://ngrok.com/docs/api-reference/endpoints/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };

@@ -29,8 +29,8 @@ namespace NgrokApi
         // <summary>
         // a list of provider-specific OAuth scopes with the permissions your OAuth app
         // would like to ask for. these may not be set if you are using the ngrok-managed
-        // oauth app (i.e. you must pass both <c>client_id</c> and <c>client_secret</c> to
-        // set scopes)
+        // oauth app (that is, you must pass both <c>client_id</c> and <c>client_secret</c>
+        // to set scopes)
         // </summary>
         [JsonProperty("scopes")]
         public List<string> Scopes { get; set; }

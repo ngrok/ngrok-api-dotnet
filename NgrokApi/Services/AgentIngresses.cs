@@ -22,7 +22,7 @@ namespace NgrokApi
         // ngrok via the new set of addresses on the returned Agent Ingress.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-agent-ingresses-create
+        // https://ngrok.com/docs/api-reference/agentingresses/create
         public async Task<AgentIngress> Create(AgentIngressCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -40,7 +40,7 @@ namespace NgrokApi
         // Delete an Agent Ingress by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-agent-ingresses-delete
+        // https://ngrok.com/docs/api-reference/agentingresses/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -61,7 +61,7 @@ namespace NgrokApi
         // Get the details of an Agent Ingress by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-agent-ingresses-get
+        // https://ngrok.com/docs/api-reference/agentingresses/get
         public async Task<AgentIngress> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -101,7 +101,7 @@ namespace NgrokApi
         // List all Agent Ingresses owned by this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-agent-ingresses-list
+        // https://ngrok.com/docs/api-reference/agentingresses/list
         public IAsyncEnumerable<AgentIngress> List(string limit = null, string beforeId = null)
         {
             return new Iterator<AgentIngress>(beforeId, async lastId =>
@@ -119,7 +119,7 @@ namespace NgrokApi
         // Update attributes of an Agent Ingress by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-agent-ingresses-update
+        // https://ngrok.com/docs/api-reference/agentingresses/update
         public async Task<AgentIngress> Update(AgentIngressUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

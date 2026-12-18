@@ -21,7 +21,7 @@ namespace NgrokApi
         // Create a new service user
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-service-users-create
+        // https://ngrok.com/docs/api-reference/serviceusers/create
         public async Task<ServiceUser> Create(ServiceUserCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -39,7 +39,7 @@ namespace NgrokApi
         // Delete a service user by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-service-users-delete
+        // https://ngrok.com/docs/api-reference/serviceusers/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -60,7 +60,7 @@ namespace NgrokApi
         // Get the details of a Bot User by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-service-users-get
+        // https://ngrok.com/docs/api-reference/serviceusers/get
         public async Task<ServiceUser> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -100,7 +100,7 @@ namespace NgrokApi
         // List all service users in this account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-service-users-list
+        // https://ngrok.com/docs/api-reference/serviceusers/list
         public IAsyncEnumerable<ServiceUser> List(string limit = null, string beforeId = null)
         {
             return new Iterator<ServiceUser>(beforeId, async lastId =>
@@ -118,7 +118,7 @@ namespace NgrokApi
         // Update attributes of a service user by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-service-users-update
+        // https://ngrok.com/docs/api-reference/serviceusers/update
         public async Task<ServiceUser> Update(ServiceUserUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

@@ -26,7 +26,7 @@ namespace NgrokApi
         // Create a new IP policy rule attached to an IP Policy.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policy-rules-create
+        // https://ngrok.com/docs/api-reference/ippolicyrules/create
         public async Task<IpPolicyRule> Create(IpPolicyRuleCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -44,7 +44,7 @@ namespace NgrokApi
         // Delete an IP policy rule.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policy-rules-delete
+        // https://ngrok.com/docs/api-reference/ippolicyrules/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -65,7 +65,7 @@ namespace NgrokApi
         // Get detailed information about an IP policy rule by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policy-rules-get
+        // https://ngrok.com/docs/api-reference/ippolicyrules/get
         public async Task<IpPolicyRule> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -105,7 +105,7 @@ namespace NgrokApi
         // List all IP policy rules on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policy-rules-list
+        // https://ngrok.com/docs/api-reference/ippolicyrules/list
         public IAsyncEnumerable<IpPolicyRule> List(string limit = null, string beforeId = null)
         {
             return new Iterator<IpPolicyRule>(beforeId, async lastId =>
@@ -123,7 +123,7 @@ namespace NgrokApi
         // Update attributes of an IP policy rule by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-policy-rules-update
+        // https://ngrok.com/docs/api-reference/ippolicyrules/update
         public async Task<IpPolicyRule> Update(IpPolicyRuleUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

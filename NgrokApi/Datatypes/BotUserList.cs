@@ -11,12 +11,12 @@ namespace NgrokApi
     public class BotUserList
     {
         // <summary>
-        // the list of all bot users on this account
+        // the list of all service users on this account
         // </summary>
         [JsonProperty("bot_users")]
         public List<BotUser> BotUsers { get; set; }
         // <summary>
-        // URI of the bot users list API resource
+        // URI of the service users list API resource
         // </summary>
         [JsonProperty("uri")]
         public Uri Uri { get; set; }

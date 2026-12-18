@@ -45,7 +45,7 @@ namespace NgrokApi
         // List all online tunnel sessions running on this account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-sessions-list
+        // https://ngrok.com/docs/api-reference/tunnelsessions/list
         public IAsyncEnumerable<TunnelSession> List(string limit = null, string beforeId = null)
         {
             return new Iterator<TunnelSession>(beforeId, async lastId =>
@@ -63,7 +63,7 @@ namespace NgrokApi
         // Get the detailed status of a tunnel session by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-sessions-get
+        // https://ngrok.com/docs/api-reference/tunnelsessions/get
         public async Task<TunnelSession> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -88,7 +88,7 @@ namespace NgrokApi
         // tunnel session ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-sessions-restart
+        // https://ngrok.com/docs/api-reference/tunnelsessions/restart
         public async Task Restart(string id)
         {
             var arg = new Item() { Id = id };
@@ -108,7 +108,7 @@ namespace NgrokApi
         // exit.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-sessions-stop
+        // https://ngrok.com/docs/api-reference/tunnelsessions/stop
         public async Task Stop(string id)
         {
             var arg = new Item() { Id = id };
@@ -138,7 +138,7 @@ namespace NgrokApi
         // has already successfully updated but has not yet been restarted
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-sessions-update
+        // https://ngrok.com/docs/api-reference/tunnelsessions/update
         public async Task Update(string id)
         {
             var arg = new TunnelSessionsUpdate() { Id = id };

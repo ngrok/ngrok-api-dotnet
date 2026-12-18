@@ -21,7 +21,7 @@ namespace NgrokApi
         // Create an Event Subscription.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-subscriptions-create
+        // https://ngrok.com/docs/api-reference/eventsubscriptions/create
         public async Task<EventSubscription> Create(EventSubscriptionCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -39,7 +39,7 @@ namespace NgrokApi
         // Delete an Event Subscription.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-subscriptions-delete
+        // https://ngrok.com/docs/api-reference/eventsubscriptions/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -60,7 +60,7 @@ namespace NgrokApi
         // Get an Event Subscription by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-subscriptions-get
+        // https://ngrok.com/docs/api-reference/eventsubscriptions/get
         public async Task<EventSubscription> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -100,7 +100,7 @@ namespace NgrokApi
         // List this Account's Event Subscriptions.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-subscriptions-list
+        // https://ngrok.com/docs/api-reference/eventsubscriptions/list
         public IAsyncEnumerable<EventSubscription> List(string limit = null, string beforeId = null)
         {
             return new Iterator<EventSubscription>(beforeId, async lastId =>
@@ -118,7 +118,7 @@ namespace NgrokApi
         // Update an Event Subscription.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-subscriptions-update
+        // https://ngrok.com/docs/api-reference/eventsubscriptions/update
         public async Task<EventSubscription> Update(EventSubscriptionUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

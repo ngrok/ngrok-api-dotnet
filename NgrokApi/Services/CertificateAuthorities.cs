@@ -29,7 +29,7 @@ namespace NgrokApi
         // Upload a new Certificate Authority
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-certificate-authorities-create
+        // https://ngrok.com/docs/api-reference/certificateauthorities/create
         public async Task<CertificateAuthority> Create(CertificateAuthorityCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -47,7 +47,7 @@ namespace NgrokApi
         // Delete a Certificate Authority
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-certificate-authorities-delete
+        // https://ngrok.com/docs/api-reference/certificateauthorities/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -68,7 +68,7 @@ namespace NgrokApi
         // Get detailed information about a certificate authority
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-certificate-authorities-get
+        // https://ngrok.com/docs/api-reference/certificateauthorities/get
         public async Task<CertificateAuthority> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -108,7 +108,7 @@ namespace NgrokApi
         // List all Certificate Authority on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-certificate-authorities-list
+        // https://ngrok.com/docs/api-reference/certificateauthorities/list
         public IAsyncEnumerable<CertificateAuthority> List(string limit = null, string beforeId = null)
         {
             return new Iterator<CertificateAuthority>(beforeId, async lastId =>
@@ -126,7 +126,7 @@ namespace NgrokApi
         // Update attributes of a Certificate Authority by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-certificate-authorities-update
+        // https://ngrok.com/docs/api-reference/certificateauthorities/update
         public async Task<CertificateAuthority> Update(CertificateAuthorityUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

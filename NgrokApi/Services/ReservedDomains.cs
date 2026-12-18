@@ -10,7 +10,7 @@ namespace NgrokApi
 
     // <summary>
     // Reserved Domains are hostnames that you can listen for traffic on. Domains
-    //  can be used to listen for http, https or tls traffic. You may use a domain
+    //  can be used to listen for http, https, or tls traffic. You may use a domain
     //  that you own by creating a CNAME record specified in the returned resource.
     //  This CNAME record points traffic for that domain to ngrok's edge servers.
     // </summary>
@@ -28,7 +28,7 @@ namespace NgrokApi
         // Create a new reserved domain.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-domains-create
+        // https://ngrok.com/docs/api-reference/reserveddomains/create
         public async Task<ReservedDomain> Create(ReservedDomainCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -46,7 +46,7 @@ namespace NgrokApi
         // Delete a reserved domain.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-domains-delete
+        // https://ngrok.com/docs/api-reference/reserveddomains/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -67,7 +67,7 @@ namespace NgrokApi
         // Get the details of a reserved domain.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-domains-get
+        // https://ngrok.com/docs/api-reference/reserveddomains/get
         public async Task<ReservedDomain> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -107,7 +107,7 @@ namespace NgrokApi
         // List all reserved domains on this account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-domains-list
+        // https://ngrok.com/docs/api-reference/reserveddomains/list
         public IAsyncEnumerable<ReservedDomain> List(string limit = null, string beforeId = null)
         {
             return new Iterator<ReservedDomain>(beforeId, async lastId =>
@@ -125,7 +125,7 @@ namespace NgrokApi
         // Update the attributes of a reserved domain.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-domains-update
+        // https://ngrok.com/docs/api-reference/reserveddomains/update
         public async Task<ReservedDomain> Update(ReservedDomainUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -143,7 +143,7 @@ namespace NgrokApi
         // Detach the certificate management policy attached to a reserved domain.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-domains-delete-certificate-management-policy
+        // https://ngrok.com/docs/api-reference/reserveddomains/delete-certificate-management-policy
         public async Task DeleteCertificateManagementPolicy(string id)
         {
             var arg = new Item() { Id = id };
@@ -164,7 +164,7 @@ namespace NgrokApi
         // Detach the certificate attached to a reserved domain.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-domains-delete-certificate
+        // https://ngrok.com/docs/api-reference/reserveddomains/delete-certificate
         public async Task DeleteCertificate(string id)
         {
             var arg = new Item() { Id = id };

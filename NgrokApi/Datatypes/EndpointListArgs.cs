@@ -24,16 +24,6 @@ namespace NgrokApi
         [JsonProperty("limit")]
         public string Limit { get; set; }
         // <summary>
-        // Filter results by endpoint IDs. Deprecated: use <c>filter</c> instead.
-        // </summary>
-        [JsonProperty("id")]
-        public List<string> Id { get; set; }
-        // <summary>
-        // Filter results by endpoint URLs. Deprecated: use <c>filter</c> instead.
-        // </summary>
-        [JsonProperty("url")]
-        public List<string> Url { get; set; }
-        // <summary>
         // A CEL expression to filter the list results. Supports logical and comparison
         // operators to match on fields such as <c>id</c>, <c>metadata</c>,
         // <c>created_at</c>, and more. See ngrok API Filtering for syntax and field
@@ -45,7 +35,7 @@ namespace NgrokApi
 
         public override string ToString()
         {
-            return $"EndpointListArgs BeforeId={ BeforeId }  Limit={ Limit }  Id={ Id }  Url={ Url }  Filter={ Filter } ";
+            return $"EndpointListArgs BeforeId={ BeforeId }  Limit={ Limit }  Filter={ Filter } ";
         }
 
         public override int GetHashCode()
@@ -56,10 +46,6 @@ namespace NgrokApi
                 hash = hash * 23 + (BeforeId?.GetHashCode() ?? 0);
 
                 hash = hash * 23 + (Limit?.GetHashCode() ?? 0);
-
-                hash = hash * 23 + (Id?.GetHashCode() ?? 0);
-
-                hash = hash * 23 + (Url?.GetHashCode() ?? 0);
 
                 hash = hash * 23 + (Filter?.GetHashCode() ?? 0);
 
@@ -78,8 +64,6 @@ namespace NgrokApi
             return (
                  this.BeforeId == other.BeforeId
                 && this.Limit == other.Limit
-                && this.Id == other.Id
-                && this.Url == other.Url
                 && this.Filter == other.Filter
             );
         }

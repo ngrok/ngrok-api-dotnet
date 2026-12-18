@@ -32,7 +32,7 @@ namespace NgrokApi
         // it securely yourself.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-credentials-create
+        // https://ngrok.com/docs/api-reference/credentials/create
         public async Task<Credential> Create(CredentialCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -50,7 +50,7 @@ namespace NgrokApi
         // Delete a tunnel authtoken credential by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-credentials-delete
+        // https://ngrok.com/docs/api-reference/credentials/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -71,7 +71,7 @@ namespace NgrokApi
         // Get detailed information about a tunnel authtoken credential
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-credentials-get
+        // https://ngrok.com/docs/api-reference/credentials/get
         public async Task<Credential> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -111,7 +111,7 @@ namespace NgrokApi
         // List all tunnel authtoken credentials on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-credentials-list
+        // https://ngrok.com/docs/api-reference/credentials/list
         public IAsyncEnumerable<Credential> List(string limit = null, string beforeId = null)
         {
             return new Iterator<Credential>(beforeId, async lastId =>
@@ -129,7 +129,7 @@ namespace NgrokApi
         // Update attributes of an tunnel authtoken credential by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-credentials-update
+        // https://ngrok.com/docs/api-reference/credentials/update
         public async Task<Credential> Update(CredentialUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
