@@ -46,18 +46,22 @@ namespace NgrokApi
         public string Token { get; set; }
         // <summary>
         // optional list of ACL rules. If unspecified, the credential will have no
-        // restrictions. The only allowed ACL rule at this time is the <c>bind</c> rule.
-        // The <c>bind</c> rule allows the caller to restrict what domains, addresses, and
-        // labels the token is allowed to bind. For example, to allow the token to open a
-        // tunnel on example.ngrok.io your ACL would include the rule
-        // <c>bind:example.ngrok.io</c>. Bind rules for domains may specify a leading
-        // wildcard to match multiple domains with a common suffix. For example, you may
-        // specify a rule of <c>bind:*.example.com</c> which will allow
+        // restrictions. ACL rules include the <c>bind</c> rule and the
+        // <c>traffic_policy:deny</c> rule. The <c>bind</c> rule allows the caller to
+        // restrict what domains, addresses, and labels the token is allowed to bind. For
+        // example, to allow the token to open a tunnel on example.ngrok.io your ACL would
+        // include the rule <c>bind:example.ngrok.io</c>. Bind rules for domains may
+        // specify a leading wildcard to match multiple domains with a common suffix. For
+        // example, you may specify a rule of <c>bind:*.example.com</c> which will allow
         // <c>x.example.com</c>, <c>y.example.com</c>, <c>*.example.com</c>, etc. Bind
         // rules for labels may specify a wildcard key and/or value to match multiple
         // labels. For example, you may specify a rule of <c>bind:*=example</c> which will
-        // allow <c>x=example</c>, <c>y=example</c>, etc. A rule of <c>'*'</c> is
-        // equivalent to no acl at all and will explicitly permit all actions.
+        // allow <c>x=example</c>, <c>y=example</c>, etc. The <c>traffic_policy:deny</c>
+        // rule stops the token from setting a Traffic Policy on its agent endpoints.
+        // Without it, an agent can use a Traffic Policy to forward traffic to any other
+        // endpoint in the account. This is true even when <c>bind</c> rules restrict the
+        // endpoints it can create. A rule of <c>'*'</c> permits all binds. It does not
+        // override <c>traffic_policy:deny</c>.
         // </summary>
         [JsonProperty("acl")]
         public List<string> Acl { get; set; }

@@ -26,7 +26,7 @@ namespace NgrokApi
         // Create a new static backend
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-static-backends-create
+        // https://ngrok.com/docs/api-reference/staticbackends/create
         public async Task<StaticBackend> Create(StaticBackendCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -44,7 +44,7 @@ namespace NgrokApi
         // Delete a static backend by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-static-backends-delete
+        // https://ngrok.com/docs/api-reference/staticbackends/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -65,7 +65,7 @@ namespace NgrokApi
         // Get detailed information about a static backend by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-static-backends-get
+        // https://ngrok.com/docs/api-reference/staticbackends/get
         public async Task<StaticBackend> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -104,7 +104,7 @@ namespace NgrokApi
         // List all static backends on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-static-backends-list
+        // https://ngrok.com/docs/api-reference/staticbackends/list
         public IAsyncEnumerable<StaticBackend> List(string limit = null, string beforeId = null)
         {
             return new Iterator<StaticBackend>(beforeId, async lastId =>
@@ -122,7 +122,7 @@ namespace NgrokApi
         // Update static backend by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-static-backends-update
+        // https://ngrok.com/docs/api-reference/staticbackends/update
         public async Task<StaticBackend> Update(StaticBackendUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

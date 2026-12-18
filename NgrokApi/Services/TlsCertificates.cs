@@ -29,7 +29,7 @@ namespace NgrokApi
         // Upload a new TLS certificate
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tls-certificates-create
+        // https://ngrok.com/docs/api-reference/tlscertificates/create
         public async Task<TlsCertificate> Create(TlsCertificateCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -47,7 +47,7 @@ namespace NgrokApi
         // Delete a TLS certificate
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tls-certificates-delete
+        // https://ngrok.com/docs/api-reference/tlscertificates/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -68,7 +68,7 @@ namespace NgrokApi
         // Get detailed information about a TLS certificate
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tls-certificates-get
+        // https://ngrok.com/docs/api-reference/tlscertificates/get
         public async Task<TlsCertificate> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -108,7 +108,7 @@ namespace NgrokApi
         // List all TLS certificates on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tls-certificates-list
+        // https://ngrok.com/docs/api-reference/tlscertificates/list
         public IAsyncEnumerable<TlsCertificate> List(string limit = null, string beforeId = null)
         {
             return new Iterator<TlsCertificate>(beforeId, async lastId =>
@@ -126,7 +126,7 @@ namespace NgrokApi
         // Update attributes of a TLS Certificate by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tls-certificates-update
+        // https://ngrok.com/docs/api-reference/tlscertificates/update
         public async Task<TlsCertificate> Update(TlsCertificateUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

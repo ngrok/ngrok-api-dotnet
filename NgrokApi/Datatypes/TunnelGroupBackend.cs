@@ -36,7 +36,7 @@ namespace NgrokApi
         [JsonProperty("metadata")]
         public string Metadata { get; set; }
         // <summary>
-        // labels to watch for tunnels on, e.g. app->foo, dc->bar
+        // labels to watch for tunnels on, for example app->foo, dc->bar
         // </summary>
         [JsonProperty("labels")]
         public Dictionary<string, string> Labels { get; set; }

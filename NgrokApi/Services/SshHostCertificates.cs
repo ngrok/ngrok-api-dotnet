@@ -27,7 +27,7 @@ namespace NgrokApi
         // Create a new SSH Host Certificate
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-host-certificates-create
+        // https://ngrok.com/docs/api-reference/sshhostcertificates/create
         public async Task<SshHostCertificate> Create(SshHostCertificateCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -45,7 +45,7 @@ namespace NgrokApi
         // Delete an SSH Host Certificate
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-host-certificates-delete
+        // https://ngrok.com/docs/api-reference/sshhostcertificates/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -66,7 +66,7 @@ namespace NgrokApi
         // Get detailed information about an SSH Host Certificate
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-host-certificates-get
+        // https://ngrok.com/docs/api-reference/sshhostcertificates/get
         public async Task<SshHostCertificate> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -105,7 +105,7 @@ namespace NgrokApi
         // List all SSH Host Certificates issued on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-host-certificates-list
+        // https://ngrok.com/docs/api-reference/sshhostcertificates/list
         public IAsyncEnumerable<SshHostCertificate> List(string limit = null, string beforeId = null)
         {
             return new Iterator<SshHostCertificate>(beforeId, async lastId =>
@@ -123,7 +123,7 @@ namespace NgrokApi
         // Update an SSH Host Certificate
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-host-certificates-update
+        // https://ngrok.com/docs/api-reference/sshhostcertificates/update
         public async Task<SshHostCertificate> Update(SshHostCertificateUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

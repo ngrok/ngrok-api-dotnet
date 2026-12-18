@@ -21,7 +21,7 @@ namespace NgrokApi
         // Create a TLS Edge
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tls-create
+        // https://ngrok.com/docs/api-reference/edgestls/create
         public async Task<TlsEdge> Create(TlsEdgeCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -39,7 +39,7 @@ namespace NgrokApi
         // Get a TLS Edge by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tls-get
+        // https://ngrok.com/docs/api-reference/edgestls/get
         public async Task<TlsEdge> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -78,7 +78,7 @@ namespace NgrokApi
         // Returns a list of all TLS Edges on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tls-list
+        // https://ngrok.com/docs/api-reference/edgestls/list
         public IAsyncEnumerable<TlsEdge> List(string limit = null, string beforeId = null)
         {
             return new Iterator<TlsEdge>(beforeId, async lastId =>
@@ -99,7 +99,7 @@ namespace NgrokApi
         // module via this API, instead use the delete module API.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tls-update
+        // https://ngrok.com/docs/api-reference/edgestls/update
         public async Task<TlsEdge> Update(TlsEdgeUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -117,7 +117,7 @@ namespace NgrokApi
         // Delete a TLS Edge by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tls-delete
+        // https://ngrok.com/docs/api-reference/edgestls/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };

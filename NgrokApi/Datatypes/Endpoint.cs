@@ -54,8 +54,8 @@ namespace NgrokApi
         public int Port { get; set; }
         // <summary>
         // whether the endpoint is <c>ephemeral</c> (served directly by an agent-initiated
-        // tunnel) or <c>edge</c> (served by an edge) or <c>cloud (represents a cloud
-        // endpoint)</c>
+        // tunnel) or <c>edge</c> (served by an edge) or <c>cloud</c> (represents a Cloud
+        // Endpoint)
         // </summary>
         [JsonProperty("type")]
         public string Type { get; set; }
@@ -110,7 +110,7 @@ namespace NgrokApi
         [JsonProperty("principal")]
         public Ref Principal { get; set; }
         // <summary>
-        // The traffic policy attached to this endpoint
+        // The Traffic Policy attached to this endpoint
         // </summary>
         [JsonProperty("traffic_policy")]
         public string TrafficPolicy { get; set; }

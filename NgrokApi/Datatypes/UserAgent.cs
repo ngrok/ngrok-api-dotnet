@@ -16,27 +16,27 @@ namespace NgrokApi
         [JsonProperty("raw")]
         public string Raw { get; set; }
         // <summary>
-        // browser name (e.g. Chrome)
+        // browser name (for example, Chrome)
         // </summary>
         [JsonProperty("browser_name")]
         public string BrowserName { get; set; }
         // <summary>
-        // browser version (e.g. 102)
+        // browser version (for example, 102)
         // </summary>
         [JsonProperty("browser_version")]
         public string BrowserVersion { get; set; }
         // <summary>
-        // type of device (e.g. Desktop)
+        // type of device (for example, Desktop)
         // </summary>
         [JsonProperty("device_type")]
         public string DeviceType { get; set; }
         // <summary>
-        // operating system name (e.g. MacOS)
+        // operating system name (for example, MacOS)
         // </summary>
         [JsonProperty("os_name")]
         public string OsName { get; set; }
         // <summary>
-        // operating system version (e.g. 10.15.7)
+        // operating system version (for example, 10.15.7)
         // </summary>
         [JsonProperty("os_version")]
         public string OsVersion { get; set; }

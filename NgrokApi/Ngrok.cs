@@ -22,6 +22,11 @@ namespace NgrokApi
             get { return new AbuseReports(apiHttpClient); }
         }
 
+        public PersonalAccessTokens PersonalAccessTokens
+        {
+            get { return new PersonalAccessTokens(apiHttpClient); }
+        }
+
         public AgentIngresses AgentIngresses
         {
             get { return new AgentIngresses(apiHttpClient); }

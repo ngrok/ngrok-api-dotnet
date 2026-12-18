@@ -26,7 +26,7 @@ namespace NgrokApi
         // Create a new Secret
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-secrets-create
+        // https://ngrok.com/docs/api-reference/secrets/create
         public async Task<Secret> Create(SecretCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -44,7 +44,7 @@ namespace NgrokApi
         // Update an existing Secret by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-secrets-update
+        // https://ngrok.com/docs/api-reference/secrets/update
         public async Task<Secret> Update(SecretUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -62,7 +62,7 @@ namespace NgrokApi
         // Delete a Secret
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-secrets-delete
+        // https://ngrok.com/docs/api-reference/secrets/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -83,7 +83,7 @@ namespace NgrokApi
         // Get a Secret by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-secrets-get
+        // https://ngrok.com/docs/api-reference/secrets/get
         public async Task<Secret> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -123,7 +123,7 @@ namespace NgrokApi
         // List all Secrets owned by account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-secrets-list
+        // https://ngrok.com/docs/api-reference/secrets/list
         public IAsyncEnumerable<Secret> List(string limit = null, string beforeId = null)
         {
             return new Iterator<Secret>(beforeId, async lastId =>

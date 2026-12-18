@@ -28,7 +28,7 @@ namespace NgrokApi
         // Create a new Failover backend
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-failover-backends-create
+        // https://ngrok.com/docs/api-reference/failoverbackends/create
         public async Task<FailoverBackend> Create(FailoverBackendCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -46,7 +46,7 @@ namespace NgrokApi
         // Delete a Failover backend by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-failover-backends-delete
+        // https://ngrok.com/docs/api-reference/failoverbackends/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -67,7 +67,7 @@ namespace NgrokApi
         // Get detailed information about a Failover backend by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-failover-backends-get
+        // https://ngrok.com/docs/api-reference/failoverbackends/get
         public async Task<FailoverBackend> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -106,7 +106,7 @@ namespace NgrokApi
         // List all Failover backends on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-failover-backends-list
+        // https://ngrok.com/docs/api-reference/failoverbackends/list
         public IAsyncEnumerable<FailoverBackend> List(string limit = null, string beforeId = null)
         {
             return new Iterator<FailoverBackend>(beforeId, async lastId =>
@@ -124,7 +124,7 @@ namespace NgrokApi
         // Update Failover backend by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-failover-backends-update
+        // https://ngrok.com/docs/api-reference/failoverbackends/update
         public async Task<FailoverBackend> Update(FailoverBackendUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

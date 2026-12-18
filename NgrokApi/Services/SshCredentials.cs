@@ -27,7 +27,7 @@ namespace NgrokApi
         // can be used to start new tunnels via ngrok's SSH gateway.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-credentials-create
+        // https://ngrok.com/docs/api-reference/sshcredentials/create
         public async Task<SshCredential> Create(SshCredentialCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -45,7 +45,7 @@ namespace NgrokApi
         // Delete an ssh_credential by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-credentials-delete
+        // https://ngrok.com/docs/api-reference/sshcredentials/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -66,7 +66,7 @@ namespace NgrokApi
         // Get detailed information about an ssh_credential
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-credentials-get
+        // https://ngrok.com/docs/api-reference/sshcredentials/get
         public async Task<SshCredential> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -106,7 +106,7 @@ namespace NgrokApi
         // List all ssh credentials on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-credentials-list
+        // https://ngrok.com/docs/api-reference/sshcredentials/list
         public IAsyncEnumerable<SshCredential> List(string limit = null, string beforeId = null)
         {
             return new Iterator<SshCredential>(beforeId, async lastId =>
@@ -124,7 +124,7 @@ namespace NgrokApi
         // Update attributes of an ssh_credential by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ssh-credentials-update
+        // https://ngrok.com/docs/api-reference/sshcredentials/update
         public async Task<SshCredential> Update(SshCredentialUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

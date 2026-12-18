@@ -27,7 +27,7 @@ namespace NgrokApi
         // Create a new reserved address.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-addrs-create
+        // https://ngrok.com/docs/api-reference/reservedaddrs/create
         public async Task<ReservedAddr> Create(ReservedAddrCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -45,7 +45,7 @@ namespace NgrokApi
         // Delete a reserved address.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-addrs-delete
+        // https://ngrok.com/docs/api-reference/reservedaddrs/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -66,7 +66,7 @@ namespace NgrokApi
         // Get the details of a reserved address.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-addrs-get
+        // https://ngrok.com/docs/api-reference/reservedaddrs/get
         public async Task<ReservedAddr> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -106,7 +106,7 @@ namespace NgrokApi
         // List all reserved addresses on this account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-addrs-list
+        // https://ngrok.com/docs/api-reference/reservedaddrs/list
         public IAsyncEnumerable<ReservedAddr> List(string limit = null, string beforeId = null)
         {
             return new Iterator<ReservedAddr>(beforeId, async lastId =>
@@ -124,7 +124,7 @@ namespace NgrokApi
         // Update the attributes of a reserved address.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-reserved-addrs-update
+        // https://ngrok.com/docs/api-reference/reservedaddrs/update
         public async Task<ReservedAddr> Update(ReservedAddrUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

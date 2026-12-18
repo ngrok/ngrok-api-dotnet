@@ -26,7 +26,7 @@ namespace NgrokApi
         // Create a new Vault
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-vaults-create
+        // https://ngrok.com/docs/api-reference/vaults/create
         public async Task<Vault> Create(VaultCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -44,7 +44,7 @@ namespace NgrokApi
         // Update an existing Vault by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-vaults-update
+        // https://ngrok.com/docs/api-reference/vaults/update
         public async Task<Vault> Update(VaultUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -62,7 +62,7 @@ namespace NgrokApi
         // Delete a Vault
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-vaults-delete
+        // https://ngrok.com/docs/api-reference/vaults/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -83,7 +83,7 @@ namespace NgrokApi
         // Get a Vault by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-vaults-get
+        // https://ngrok.com/docs/api-reference/vaults/get
         public async Task<Vault> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -122,7 +122,7 @@ namespace NgrokApi
         // Get Secrets by Vault ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-vaults-get-secrets-by-vault
+        // https://ngrok.com/docs/api-reference/vaults/get-secrets-by-vault
         public IAsyncEnumerable<Secret> GetSecretsByVault(string id, string limit = null, string beforeId = null)
         {
             return new Iterator<Secret>(beforeId, async lastId =>
@@ -159,7 +159,7 @@ namespace NgrokApi
         // List all Vaults owned by account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-vaults-list
+        // https://ngrok.com/docs/api-reference/vaults/list
         public IAsyncEnumerable<Vault> List(string limit = null, string beforeId = null)
         {
             return new Iterator<Vault>(beforeId, async lastId =>

@@ -43,7 +43,8 @@ namespace NgrokApi
         public string Addr { get; set; }
         // <summary>
         // reserve the address in this geographic ngrok datacenter. Optional, default is
-        // us. (au, eu, ap, us, jp, in, sa)
+        // <c>us</c>. (<c>au</c>, <c>eu</c>, <c>ap</c>, <c>us</c>, <c>jp</c>, <c>in</c>,
+        // <c>sa</c>)
         // </summary>
         [JsonProperty("region")]
         public string Region { get; set; }

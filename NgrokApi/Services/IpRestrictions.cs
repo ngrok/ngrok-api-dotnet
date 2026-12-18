@@ -30,7 +30,7 @@ namespace NgrokApi
         // Create a new IP restriction
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-restrictions-create
+        // https://ngrok.com/docs/api-reference/iprestrictions/create
         public async Task<IpRestriction> Create(IpRestrictionCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -48,7 +48,7 @@ namespace NgrokApi
         // Delete an IP restriction
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-restrictions-delete
+        // https://ngrok.com/docs/api-reference/iprestrictions/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -69,7 +69,7 @@ namespace NgrokApi
         // Get detailed information about an IP restriction
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-restrictions-get
+        // https://ngrok.com/docs/api-reference/iprestrictions/get
         public async Task<IpRestriction> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -109,7 +109,7 @@ namespace NgrokApi
         // List all IP restrictions on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-restrictions-list
+        // https://ngrok.com/docs/api-reference/iprestrictions/list
         public IAsyncEnumerable<IpRestriction> List(string limit = null, string beforeId = null)
         {
             return new Iterator<IpRestriction>(beforeId, async lastId =>
@@ -127,7 +127,7 @@ namespace NgrokApi
         // Update attributes of an IP restriction by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-ip-restrictions-update
+        // https://ngrok.com/docs/api-reference/iprestrictions/update
         public async Task<IpRestriction> Update(IpRestrictionUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
