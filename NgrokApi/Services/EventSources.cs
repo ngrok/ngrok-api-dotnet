@@ -21,7 +21,7 @@ namespace NgrokApi
         // Add an additional type for which this event subscription will trigger
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-sources-create
+        // https://ngrok.com/docs/api-reference/eventsources/create
         public async Task<EventSource> Create(EventSourceCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -39,7 +39,7 @@ namespace NgrokApi
         // Remove a type for which this event subscription will trigger
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-sources-delete
+        // https://ngrok.com/docs/api-reference/eventsources/delete
         public async Task Delete(EventSourceItem arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -58,7 +58,7 @@ namespace NgrokApi
         // Get the details for a given type that triggers for the given event subscription
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-sources-get
+        // https://ngrok.com/docs/api-reference/eventsources/get
         public async Task<EventSource> Get(EventSourceItem arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -78,7 +78,7 @@ namespace NgrokApi
         // List the types for which this event subscription will trigger
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-sources-list
+        // https://ngrok.com/docs/api-reference/eventsources/list
         public async Task<EventSourceList> List(string subscriptionId)
         {
             var arg = new EventSourcePaging() { SubscriptionId = subscriptionId };
@@ -100,7 +100,7 @@ namespace NgrokApi
         // Update the type for which this event subscription will trigger
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-sources-update
+        // https://ngrok.com/docs/api-reference/eventsources/update
         public async Task<EventSource> Update(EventSourceUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

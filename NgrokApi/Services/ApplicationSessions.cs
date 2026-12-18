@@ -21,7 +21,7 @@ namespace NgrokApi
         // Get an application session by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-application-sessions-get
+        // https://ngrok.com/docs/api-reference/applicationsessions/get
         public async Task<ApplicationSession> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -43,7 +43,7 @@ namespace NgrokApi
         // Delete an application session by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-application-sessions-delete
+        // https://ngrok.com/docs/api-reference/applicationsessions/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -81,7 +81,7 @@ namespace NgrokApi
         // List all application sessions for this account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-application-sessions-list
+        // https://ngrok.com/docs/api-reference/applicationsessions/list
         public IAsyncEnumerable<ApplicationSession> List(string limit = null, string beforeId = null)
         {
             return new Iterator<ApplicationSession>(beforeId, async lastId =>

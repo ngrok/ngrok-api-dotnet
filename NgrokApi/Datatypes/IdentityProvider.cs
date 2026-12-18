@@ -11,12 +11,12 @@ namespace NgrokApi
     public class IdentityProvider
     {
         // <summary>
-        // name of the identity provider (e.g. Google)
+        // name of the identity provider (for example, Google)
         // </summary>
         [JsonProperty("name")]
         public string Name { get; set; }
         // <summary>
-        // URL of the identity provider (e.g. <see
+        // URL of the identity provider (for example, <see
         // href="https://accounts.google.com">https://accounts.google.com</see>)
         // </summary>
         [JsonProperty("url")]

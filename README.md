@@ -13,7 +13,7 @@ This library is published on [nuget](https://www.nuget.org/packages/NgrokApi/)
 
 ## Support
 
-The best place to get support using this library is through the [ngrok Slack Community](https://ngrok.com/slack). If you find any bugs, please contribute by opening a [new GitHub issue](https://github.com/ngrok/ngrok-api-dotnet/issues/new/choose).
+The best place to get support using this library is by opening a [new GitHub issue](https://github.com/ngrok/ngrok-api-dotnet/issues/new/choose). For account or billing questions, contact [ngrok support](https://ngrok.com/support).
 
 ## Documentation
 
@@ -34,7 +34,11 @@ No compatibility promises are made for versions < 1.0.0.
 
 ### Quickstart
 
+Create an [access token](https://ngrok.com/docs/iam/access-tokens). Set `NGROK_API_KEY` to the token.
+
 ### Create an IP Policy that allows traffic from some subnets
+
+Grant the token `ip-policies:write` to run this example.
 
 ```csharp
 using NgrokApi;
@@ -80,13 +84,13 @@ public class Example
 ### Conventions
 
 Conventional usage of this package is to construct the root `Ngrok` API client
-object with an API key and then to access API resources as properties of that
+object with an [access token](https://ngrok.com/docs/iam/access-tokens) and then to access API resources as properties of that
 object. Do not construct the individual API resource Client classes in your
 application code.
 
 ```csharp
 // create the root api client
-var ngrok = new Ngrok(apiKey);
+var ngrok = new Ngrok(Environment.GetEnvironmentVariable("NGROK_API_KEY"));
 
 // clients for all api resources (like ip policies) are acccessible as properties of the root client
 var policy = await ngrok.IpPolicies.Get(policyId);

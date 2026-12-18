@@ -26,7 +26,7 @@ namespace NgrokApi
         // Create a new TunnelGroup backend
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-group-backends-create
+        // https://ngrok.com/docs/api-reference/tunnelgroupbackends/create
         public async Task<TunnelGroupBackend> Create(TunnelGroupBackendCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -44,7 +44,7 @@ namespace NgrokApi
         // Delete a TunnelGroup backend by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-group-backends-delete
+        // https://ngrok.com/docs/api-reference/tunnelgroupbackends/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -65,7 +65,7 @@ namespace NgrokApi
         // Get detailed information about a TunnelGroup backend by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-group-backends-get
+        // https://ngrok.com/docs/api-reference/tunnelgroupbackends/get
         public async Task<TunnelGroupBackend> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -104,7 +104,7 @@ namespace NgrokApi
         // List all TunnelGroup backends on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-group-backends-list
+        // https://ngrok.com/docs/api-reference/tunnelgroupbackends/list
         public IAsyncEnumerable<TunnelGroupBackend> List(string limit = null, string beforeId = null)
         {
             return new Iterator<TunnelGroupBackend>(beforeId, async lastId =>
@@ -122,7 +122,7 @@ namespace NgrokApi
         // Update TunnelGroup backend by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-tunnel-group-backends-update
+        // https://ngrok.com/docs/api-reference/tunnelgroupbackends/update
         public async Task<TunnelGroupBackend> Update(TunnelGroupBackendUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

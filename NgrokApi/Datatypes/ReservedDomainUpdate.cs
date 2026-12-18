@@ -37,8 +37,7 @@ namespace NgrokApi
         [JsonProperty("certificate_management_policy")]
         public ReservedDomainCertPolicy CertificateManagementPolicy { get; set; }
         // <summary>
-        // DNS resolver targets configured for the reserved domain, or empty for "global"
-        // resolution.
+        // Region and IP resolution targets configured for the Domain.
         // </summary>
         [JsonProperty("resolves_to")]
         public List<ReservedDomainResolvesToEntry> ResolvesTo { get; set; }

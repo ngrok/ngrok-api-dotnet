@@ -22,7 +22,7 @@ namespace NgrokApi
         // associated with an Event Subscription.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-destinations-create
+        // https://ngrok.com/docs/api-reference/eventdestinations/create
         public async Task<EventDestination> Create(EventDestinationCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -41,7 +41,7 @@ namespace NgrokApi
         // Event Subscription.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-destinations-delete
+        // https://ngrok.com/docs/api-reference/eventdestinations/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -62,7 +62,7 @@ namespace NgrokApi
         // Get detailed information about an Event Destination by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-destinations-get
+        // https://ngrok.com/docs/api-reference/eventdestinations/get
         public async Task<EventDestination> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -102,7 +102,7 @@ namespace NgrokApi
         // List all Event Destinations on this account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-destinations-list
+        // https://ngrok.com/docs/api-reference/eventdestinations/list
         public IAsyncEnumerable<EventDestination> List(string limit = null, string beforeId = null)
         {
             return new Iterator<EventDestination>(beforeId, async lastId =>
@@ -120,7 +120,7 @@ namespace NgrokApi
         // Update attributes of an Event Destination.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-event-destinations-update
+        // https://ngrok.com/docs/api-reference/eventdestinations/update
         public async Task<EventDestination> Update(EventDestinationUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;

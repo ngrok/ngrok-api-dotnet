@@ -23,12 +23,12 @@ namespace NgrokApi
         }
 
         // <summary>
-        // Creates a new abuse report which will be reviewed by our system and abuse
+        // Creates a new abuse report which will be reviewed by the ngrok abuse system and
         // response team. This API is only available to authorized accounts. Contact
         // abuse@ngrok.com to request access
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-abuse-reports-create
+        // https://ngrok.com/docs/api-reference/abusereports/create
         public async Task<AbuseReport> Create(AbuseReportCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -46,7 +46,7 @@ namespace NgrokApi
         // Get the detailed status of abuse report by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-abuse-reports-get
+        // https://ngrok.com/docs/api-reference/abusereports/get
         public async Task<AbuseReport> Get(string id)
         {
             var arg = new Item() { Id = id };

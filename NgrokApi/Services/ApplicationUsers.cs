@@ -21,7 +21,7 @@ namespace NgrokApi
         // Get an application user by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-application-users-get
+        // https://ngrok.com/docs/api-reference/applicationusers/get
         public async Task<ApplicationUser> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -43,7 +43,7 @@ namespace NgrokApi
         // Delete an application user by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-application-users-delete
+        // https://ngrok.com/docs/api-reference/applicationusers/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -81,7 +81,7 @@ namespace NgrokApi
         // List all application users for this account.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-application-users-list
+        // https://ngrok.com/docs/api-reference/applicationusers/list
         public IAsyncEnumerable<ApplicationUser> List(string limit = null, string beforeId = null)
         {
             return new Iterator<ApplicationUser>(beforeId, async lastId =>

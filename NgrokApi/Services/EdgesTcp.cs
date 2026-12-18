@@ -21,7 +21,7 @@ namespace NgrokApi
         // Create a TCP Edge
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tcp-create
+        // https://ngrok.com/docs/api-reference/edgestcp/create
         public async Task<TcpEdge> Create(TcpEdgeCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -39,7 +39,7 @@ namespace NgrokApi
         // Get a TCP Edge by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tcp-get
+        // https://ngrok.com/docs/api-reference/edgestcp/get
         public async Task<TcpEdge> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -78,7 +78,7 @@ namespace NgrokApi
         // Returns a list of all TCP Edges on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tcp-list
+        // https://ngrok.com/docs/api-reference/edgestcp/list
         public IAsyncEnumerable<TcpEdge> List(string limit = null, string beforeId = null)
         {
             return new Iterator<TcpEdge>(beforeId, async lastId =>
@@ -99,7 +99,7 @@ namespace NgrokApi
         // module via this API, instead use the delete module API.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tcp-update
+        // https://ngrok.com/docs/api-reference/edgestcp/update
         public async Task<TcpEdge> Update(TcpEdgeUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -117,7 +117,7 @@ namespace NgrokApi
         // Delete a TCP Edge by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-tcp-delete
+        // https://ngrok.com/docs/api-reference/edgestcp/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };

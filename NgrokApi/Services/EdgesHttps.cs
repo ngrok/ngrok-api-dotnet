@@ -21,7 +21,7 @@ namespace NgrokApi
         // Create an HTTPS Edge
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-create
+        // https://ngrok.com/docs/api-reference/edgeshttps/create
         public async Task<HttpsEdge> Create(HttpsEdgeCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -39,7 +39,7 @@ namespace NgrokApi
         // Get an HTTPS Edge by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-get
+        // https://ngrok.com/docs/api-reference/edgeshttps/get
         public async Task<HttpsEdge> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -78,7 +78,7 @@ namespace NgrokApi
         // Returns a list of all HTTPS Edges on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-list
+        // https://ngrok.com/docs/api-reference/edgeshttps/list
         public IAsyncEnumerable<HttpsEdge> List(string limit = null, string beforeId = null)
         {
             return new Iterator<HttpsEdge>(beforeId, async lastId =>
@@ -99,7 +99,7 @@ namespace NgrokApi
         // module via this API, instead use the delete module API.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-update
+        // https://ngrok.com/docs/api-reference/edgeshttps/update
         public async Task<HttpsEdge> Update(HttpsEdgeUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -117,7 +117,7 @@ namespace NgrokApi
         // Delete an HTTPS Edge by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-edges-https-delete
+        // https://ngrok.com/docs/api-reference/edgeshttps/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };

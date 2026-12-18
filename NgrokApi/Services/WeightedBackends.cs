@@ -28,7 +28,7 @@ namespace NgrokApi
         // Create a new Weighted backend
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-weighted-backends-create
+        // https://ngrok.com/docs/api-reference/weightedbackends/create
         public async Task<WeightedBackend> Create(WeightedBackendCreate arg)
         {
             List<KeyValuePair<string, string>> query = null;
@@ -46,7 +46,7 @@ namespace NgrokApi
         // Delete a Weighted backend by ID.
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-weighted-backends-delete
+        // https://ngrok.com/docs/api-reference/weightedbackends/delete
         public async Task Delete(string id)
         {
             var arg = new Item() { Id = id };
@@ -67,7 +67,7 @@ namespace NgrokApi
         // Get detailed information about a Weighted backend by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-weighted-backends-get
+        // https://ngrok.com/docs/api-reference/weightedbackends/get
         public async Task<WeightedBackend> Get(string id)
         {
             var arg = new Item() { Id = id };
@@ -106,7 +106,7 @@ namespace NgrokApi
         // List all Weighted backends on this account
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-weighted-backends-list
+        // https://ngrok.com/docs/api-reference/weightedbackends/list
         public IAsyncEnumerable<WeightedBackend> List(string limit = null, string beforeId = null)
         {
             return new Iterator<WeightedBackend>(beforeId, async lastId =>
@@ -124,7 +124,7 @@ namespace NgrokApi
         // Update Weighted backend by ID
         // </summary>
         //
-        // https://ngrok.com/docs/api#api-weighted-backends-update
+        // https://ngrok.com/docs/api-reference/weightedbackends/update
         public async Task<WeightedBackend> Update(WeightedBackendUpdate arg)
         {
             List<KeyValuePair<string, string>> query = null;
