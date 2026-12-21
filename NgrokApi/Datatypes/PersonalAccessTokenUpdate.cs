@@ -25,10 +25,16 @@ namespace NgrokApi
         // </summary>
         [JsonProperty("scopes")]
         public List<string> Scopes { get; set; }
+        // <summary>
+        // replaces the token's acl rules. Omit to keep them. An empty list removes the
+        // acl.
+        // </summary>
+        [JsonProperty("acl")]
+        public List<string> Acl { get; set; }
 
         public override string ToString()
         {
-            return $"PersonalAccessTokenUpdate Id={ Id }  Description={ Description }  Scopes={ Scopes } ";
+            return $"PersonalAccessTokenUpdate Id={ Id }  Description={ Description }  Scopes={ Scopes }  Acl={ Acl } ";
         }
 
         public override int GetHashCode()
@@ -41,6 +47,8 @@ namespace NgrokApi
                 hash = hash * 23 + (Description?.GetHashCode() ?? 0);
 
                 hash = hash * 23 + (Scopes?.GetHashCode() ?? 0);
+
+                hash = hash * 23 + (Acl?.GetHashCode() ?? 0);
 
                 return hash;
             }
@@ -58,6 +66,7 @@ namespace NgrokApi
                  this.Id == other.Id
                 && this.Description == other.Description
                 && this.Scopes == other.Scopes
+                && this.Acl == other.Acl
             );
         }
 

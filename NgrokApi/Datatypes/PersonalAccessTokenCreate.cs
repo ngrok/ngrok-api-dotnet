@@ -28,9 +28,10 @@ namespace NgrokApi
         public List<string> Scopes { get; set; }
         // <summary>
         // optional rules that limit what this token can reach. <c>bind:</c> rules limit
-        // the endpoints its agent can start. <c>traffic_policy:deny</c> stops its agent
-        // from setting a traffic policy. The acl doesn't limit the API calls the token's
-        // scopes allow.
+        // the endpoints its agent can start. <c>connect:</c> rules limit the private
+        // endpoints it can dial, for example <c>connect:*.staging.internal</c>.
+        // <c>traffic_policy:deny</c> stops its agent from setting a Traffic Policy. The
+        // acl doesn't limit the API calls the token's scopes allow.
         // </summary>
         [JsonProperty("acl")]
         public List<string> Acl { get; set; }

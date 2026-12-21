@@ -150,7 +150,7 @@ namespace NgrokApi
         }
 
         // <summary>
-        // Update the description or scopes of an access token by ID.
+        // Update the description, scopes, or acl of an access token by ID.
         // </summary>
         //
         // https://ngrok.com/docs/api-reference/personalaccesstokens/update
